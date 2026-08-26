@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Bryan Moraes 👋
 
-<!--
-**Mory4n/Mory4n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas no CEUNSP  
+🐍 Estudando Python e fundamentos de desenvolvimento de software  
+💻 Desenvolvendo projetos práticos e buscando oportunidades de estágio em tecnologia 
+📍 Itu, SP, Brasil
 
-Here are some ideas to get you started:
+## Tecnologias e ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Google Colab
+
+## Contato
+
+- E-mail: bryan.moraes.dev@gmail.com
