@@ -29,6 +29,7 @@
 - **[Sistema de Cadastro e Análise de Dados em Python](https://github.com/Mory4n/sistema-analise-dados-python)** — Aplicação executada pelo terminal para cadastro, organização e análise de dados numéricos.
 - **Organizador de Estudos** — Aplicação web acadêmica para gerenciamento de tarefas.
 - **Painel de Mestre** — Protótipo de uma ferramenta web para gerenciamento de sessões de RPG de mesa.
+- **[Portfólio profissional](https://mory4n.github.io/)** — Site pessoal desenvolvido para apresentar minha trajetória acadêmica, competências e projetos.
 
 ## Contato
 
